@@ -23,10 +23,6 @@ elems.forEach(element => {
     });
 });
 
-
-
-
-
 var swiper = new Swiper(".mySwiper", {
     slidesPerView: "auto",
     centeredSlides: true,

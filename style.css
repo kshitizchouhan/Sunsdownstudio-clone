@@ -15,7 +15,7 @@
     src: url(./NeueHaasDisplayRoman.ttf);
 }
 
-* {
+*{
     margin: 0;
     padding: 0;
     box-sizing: border-box;
@@ -37,7 +37,6 @@ body {
     min-height: 100vh;
     width: 100vw;
     background-color: #EFEAE3;
-    /* border:2px solid black; */
     position: relative;
     padding: 0 2vw;
 }
@@ -46,7 +45,6 @@ nav {
     height: 100px;
     width: 100%;
     padding: 2vw 2vw;
-    /* background-color: red; */
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -116,7 +114,6 @@ h4 a:hover {
 .centre {
     height: 67vh;
     width: 100%;
-    /* background-color:yellow; */
     display: flex;
     align-items: flex-end;
     justify-content: space-between;
@@ -176,10 +173,7 @@ video {
     height: 30vw;
     width: 30vw;
     border-radius: 50%;
-    /* background-color: blue; */
     background-color: #FE320A;
-    /* border-top-left-radius:50%;
-    border-bottom-left-radius:50% ; */
     filter: blur(20px);
     position: absolute;
     animation-name: anime2;
@@ -543,7 +537,7 @@ video {
     background-color: #EFEAE3;
 }
 
-.swiper {git 
+.swiper {
     width: 100%;
     height: 100%;
 }
@@ -675,7 +669,8 @@ p {
 
 }
 
-/* .shape1 {
+/* footer background color  */
+.shape1 {
     position: absolute;
     background-color: #fe330a;
     filter: blur(50px);
@@ -705,7 +700,7 @@ p {
     animation-timing-function: linear;
     animation-iteration-count: infinite;
     animation-direction: alternate;
-} */
+}
 
 @media(max-width:600px){
     .page1 {
@@ -714,13 +709,14 @@ p {
         background-color: #EFEAE3;
         /* border:2px solid black; */
         position: relative;
-        padding: 0 5vw;
+        padding: 0vw 0vw;
     }
     
     nav {
         
-        padding: 8vw 2vw;
-        /* background-color: red; */
+        padding: 8vw 5vw;
+        background-color: #EFEAE3;
+        
         
     }
     
